@@ -1,0 +1,261 @@
+{
+  "personal": {
+    "name": "Felipe Guzman Chaves",
+    "title_es": "Analista de Datos | Ingeniero Químico",
+    "title_en": "Data Analyst | Chemical Engineer",
+    "location": "Bogotá, Colombia",
+    "email": "felipeguzmanchaves@gmail.com",
+    "phone": "+57 317 449 4055",
+    "english_level": "Avanzado",
+    "linkedin": "https://www.linkedin.com/in/felipeguzman-chaves",
+    "github": "https://github.com/PipeG8",
+    "cv_file": "Profile.pdf",
+    "logo_initials": "FGC",
+    "status_es": "Disponible para oportunidades",
+    "status_en": "Open to opportunities",
+    "photo": "foto-felipe.jpg"
+  },
+  "hero": {
+    "description_es": "Transformando datos complejos en decisiones estratégicas. Combino visión de negocio, pensamiento analítico y automatización de procesos para generar valor tangible.",
+    "description_en": "Transforming complex data into strategic decisions. I combine business vision, analytical thinking, and process automation to generate tangible value.",
+    "greeting_es": "Hola, soy Felipe",
+    "greeting_en": "Hi, I'm Felipe",
+    "headline_es": "Ingeniero Químico que convierte datos de operación en decisiones: +37% de producción atendida y hasta 3 h/día de trabajo manual ahorradas.",
+    "headline_en": "Chemical Engineer who turns operations data into decisions: +37% production handled and up to 3 h/day of manual work saved.",
+    "process": [
+      {
+        "n": "#01",
+        "es": "Extraer con SQL",
+        "en": "Extract with SQL"
+      },
+      {
+        "n": "#02",
+        "es": "Limpiar con Python",
+        "en": "Clean with Python"
+      },
+      {
+        "n": "#03",
+        "es": "Analizar",
+        "en": "Analyze"
+      },
+      {
+        "n": "#04",
+        "es": "Visualizar en Power BI",
+        "en": "Visualize in Power BI"
+      }
+    ]
+  },
+  "about": {
+    "bio_es": "Soy Ingeniero Químico y llegué a los datos desde la operación: dirigí producción, costeé productos y vi de cerca cuánto cambia una decisión cuando se apoya en números confiables. Hoy trabajo con SQL, Python y Power BI y sigo formándome en ciencia de datos e IA.",
+    "bio_en": "I'm a Chemical Engineer and I came to data from operations: I managed production, costed products and saw first-hand how much a decision improves when backed by reliable numbers. Today I work with SQL, Python and Power BI and keep training in data science and AI.",
+    "facts": {
+      "education_es": "Ingeniería Química, Universidad de América (2016 – 2022). Bootcamp de Ciencia de Datos, TripleTen (en curso).",
+      "education_en": "Chemical Engineering, Universidad de América (2016 – 2022). Data Science Bootcamp, TripleTen (in progress).",
+      "languages_es": "Español nativo, inglés avanzado.",
+      "languages_en": "Native Spanish, advanced English.",
+      "availability_es": "Abierto a oportunidades como Data Analyst o Data Scientist.",
+      "availability_en": "Open to opportunities as a Data Analyst or Data Scientist."
+    }
+  },
+  "skills": [
+    "Python",
+    "SQL",
+    "Pandas",
+    "NumPy",
+    "Power BI",
+    "DAX",
+    "Power Query",
+    "Excel",
+    "ASPEN Plus"
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "period": "Ene 2024 — Ene 2025",
+      "role_es": "Analista de Datos & Jefe de Producción",
+      "role_en": "Data Analyst & Production Manager",
+      "company": "Arla SAS",
+      "location": "Bogotá",
+      "description_es": "Implementé sistema de tiempos y movimientos, actualicé ERP, generé dashboards en Power BI para alta gerencia y lideré equipo de 6–8 operarios.",
+      "description_en": "Implemented a time-and-motion system, updated ERP, built Power BI dashboards for senior management, and led a team of 6–8 operators.",
+      "highlights_es": [
+        "Sistema innovador de tiempos y movimientos",
+        "Actualización del sistema ERP",
+        "Dashboards estratégicos en Power BI",
+        "Liderazgo de equipo de 6-8 operarios",
+        "Formulación y costeo de productos de limpieza"
+      ],
+      "highlights_en": [
+        "Innovative time-and-motion system",
+        "ERP system update",
+        "Strategic Power BI dashboards",
+        "Leadership of 6-8 person team",
+        "Product formulation and cost analysis"
+      ]
+    },
+    {
+      "id": 2,
+      "period": "Ago 2021 — Ago 2022",
+      "role_es": "Analista de Datos",
+      "role_en": "Data Analyst",
+      "company": "CEN&T Ingenieros Consultores SAS",
+      "location": "Bogotá",
+      "description_es": "Análisis de datos en proyectos Oil & Gas, diseño de plantas de tratamiento de gas, control de proyectos con MS Project y automatización de documentación.",
+      "description_en": "Data analysis in Oil & Gas projects, gas treatment plant design, project control with MS Project, and documentation automation.",
+      "highlights_es": [
+        "Análisis de datos operativos y energéticos en Oil & Gas",
+        "Validación de diagramas BFD, PFD y P&ID",
+        "Control de proyectos con Microsoft Project",
+        "Automatización que redujo 3h diarias de trabajo operativo",
+        "Traducción técnica inglés–español"
+      ],
+      "highlights_en": [
+        "Operational and energy data analysis in Oil & Gas",
+        "Validation of BFD, PFD, and P&ID diagrams",
+        "Project control with Microsoft Project",
+        "Automation reducing 3 daily hours of operational work",
+        "Technical translation English–Spanish"
+      ]
+    },
+    {
+      "id": 3,
+      "period": "Ago 2019 — Ago 2021",
+      "role_es": "Profesor de Química",
+      "role_en": "Chemistry Teacher",
+      "company": "Better Human Education",
+      "location": "Bogotá",
+      "description_es": "Desarrollé estrategias digitales de enseñanza y coordiné grupos, fortaleciendo habilidades de liderazgo y comunicación.",
+      "description_en": "Developed digital teaching strategies and coordinated groups, strengthening leadership and communication skills.",
+      "highlights_es": [
+        "Estrategias digitales con herramientas Google y PowerPoint",
+        "Coordinación de grupos y liderazgo",
+        "Comunicación efectiva e identificación de habilidades"
+      ],
+      "highlights_en": [
+        "Digital strategies with Google tools and PowerPoint",
+        "Group coordination and leadership",
+        "Effective communication and skills identification"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree_es": "Ingeniería Química",
+      "degree_en": "Chemical Engineering",
+      "institution": "Universidad de América",
+      "location": "Bogotá, Colombia",
+      "period": "2016 — 2022"
+    }
+  ],
+  "certifications": [
+    "Introducción a Python para Ingeniería Química",
+    "ASPEN Plus Intermediate Process Learning",
+    "Excel Intermedio"
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Production Performance Analysis 2023 vs 2024",
+      "category": "Power BI",
+      "featured": true,
+      "description_es": "Dashboard en Power BI para comparar desempeño de producción entre años, analizando tendencias, variaciones mensuales, estacionalidad y KPIs.",
+      "description_en": "Power BI dashboard comparing production performance across years, analyzing trends, monthly variations, seasonality, and KPIs.",
+      "technologies": [
+        "Power BI",
+        "DAX",
+        "Power Query"
+      ],
+      "github_url": "https://github.com/PipeG8",
+      "visual_type": "bar_chart",
+      "visual_theme": "green-dark"
+    },
+    {
+      "id": 2,
+      "title": "Business Performance Dashboard",
+      "category": "Business Analytics",
+      "featured": false,
+      "description_es": "Dashboards ejecutivos para monitorear indicadores de negocio, desempeño mensual y comparativos históricos.",
+      "description_en": "Executive dashboards to monitor business KPIs, monthly performance, and historical comparisons.",
+      "technologies": [
+        "Power BI",
+        "DAX",
+        "Excel"
+      ],
+      "github_url": "https://github.com/PipeG8",
+      "visual_type": "line_chart",
+      "visual_theme": "blue-dark"
+    },
+    {
+      "id": 3,
+      "title": "Process Automation & Data Analysis",
+      "category": "Automatización",
+      "featured": false,
+      "description_es": "Automatización de procesos operativos con Python y SQL para optimizar tiempos, limpiar datos y generar reportes automáticos. Reducción de hasta 3h de trabajo manual diario.",
+      "description_en": "Operational process automation with Python and SQL to optimize processing times, clean data, and generate automated reports. Reduction of up to 3 hours of manual work per day.",
+      "technologies": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Excel"
+      ],
+      "github_url": "https://github.com/PipeG8",
+      "visual_type": "hex_grid",
+      "visual_theme": "amber-dark"
+    },
+    {
+      "id": 4,
+      "title": "NFC Analytics Dashboard",
+      "category": "End-to-End Analytics",
+      "featured": false,
+      "description_es": "Proyecto end-to-end para un negocio de accesorios NFC con datos sintéticos: limpieza con Python, base de datos en PostgreSQL y dashboard en Power BI. Insight clave: Bogotá, Medellín y Cali concentran ~80% de las ventas y Instagram, TikTok y Facebook originan el 70.79% de las transacciones.",
+      "description_en": "End-to-end project for an NFC accessories business using synthetic data: Python cleaning, PostgreSQL database, and Power BI dashboard. Key insight: Bogotá, Medellín and Cali make up ~80% of sales, and Instagram, TikTok and Facebook drive 70.79% of transactions.",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "SQL",
+        "PostgreSQL",
+        "Power BI"
+      ],
+      "github_url": "https://github.com/PipeG8/nfc-analytics",
+      "visual_type": "bar_chart",
+      "visual_theme": "teal-dark"
+    }
+  ],
+  "contact": {
+    "linkedin": {
+      "url": "https://www.linkedin.com/in/felipeguzman-chaves",
+      "label_es": "Conecta profesionalmente",
+      "label_en": "Connect professionally"
+    },
+    "github": {
+      "url": "https://github.com/PipeG8",
+      "label_es": "Explora mi código",
+      "label_en": "Explore my code"
+    },
+    "email": {
+      "address": "felipeguzmanchaves@gmail.com",
+      "label_es": "Envíame un mensaje",
+      "label_en": "Send me a message"
+    }
+  },
+  "design": {
+    "theme": "dark",
+    "accent_color": "#c8f542",
+    "background_color": "#080808",
+    "card_color": "#0f0f0f",
+    "font_display": "Syne",
+    "font_mono": "DM Mono",
+    "language_default": "es",
+    "languages_available": [
+      "es",
+      "en"
+    ],
+    "layout": "hero-with-photo > companies > cases > experience > about+facts > contact"
+  },
+  "companies": [
+    "Arla SAS",
+    "CEN&T Ingenieros Consultores SAS",
+    "Better Human Education"
+  ]
+}
